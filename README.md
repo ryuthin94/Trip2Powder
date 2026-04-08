@@ -93,7 +93,7 @@ Trip2Powder provides:
 - Track bug fixes
 - Monitor project development
 
-## 🔧 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -104,7 +104,7 @@ Trip2Powder provides:
 | **Deployment** | Vercel |
 | **Package Manager** | npm / yarn |
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -116,7 +116,7 @@ Trip2Powder provides:
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/Trip2Powder.git
+git clone https://github.com/ryuthin94/Trip2Powder.git
 cd Trip2Powder
 ```
 
@@ -151,7 +151,7 @@ npm run build
 npm start
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Trip2Powder/
@@ -186,7 +186,7 @@ Trip2Powder/
 └── README.md
 ```
 
-## 💡 Usage
+## Usage
 
 ### Planning a Trip
 
@@ -213,38 +213,38 @@ Trip2Powder/
 - Visit the **Patch Notes** section to see what's new
 - Track features being added and improvements being made
 
-## 🗺️ Roadmap
+## Roadmap
 
 ### Phase 1: Beta (Current)
-- ✅ Basic trip planner form
-- ✅ Cost estimator
-- ✅ Preparation checklist
-- ✅ Notes section
-- ✅ Local storage
-- ✅ Patch notes tracking
+- Basic trip planner form
+- Cost estimator
+- Preparation checklist
+- Notes section
+- Local storage
+- Patch notes tracking
 
 ### Phase 2: Enhanced Beta
-- 📱 Improved mobile responsiveness
-- 🏔️ Resort presets (Niseko, Furano, Hakuba, etc.)
-- 🎨 Dark mode support
-- 📊 Trip comparison feature
-- 💾 Export as PDF
+- Improved mobile responsiveness
+- Resort presets (Niseko, Furano, Hakuba, etc.)
+- Dark mode support
+- Trip comparison feature
+- Export as PDF
 
 ### Phase 3: Advanced Features
-- ☁️ Cloud save with user accounts
-- 🌤️ Weather integration
-- 📍 Maps integration
-- 🔗 Shareable trip links
-- 🤝 Collaborative trip planning
-- 💳 Cost splitting calculator
+- Cloud save with user accounts
+- Weather integration
+- Maps integration
+- Shareable trip links
+- Collaborative trip planning
+- Cost splitting calculator
 
 ### Phase 4: Platform Expansion
-- 📱 Native mobile apps (iOS/Android)
-- 🏨 Hotel booking integration
-- ✈️ Flight search integration
-- 💳 Payment processing
+- Native mobile apps (iOS/Android)
+- Hotel booking integration
+- Flight search integration
+- Payment processing
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Trip2Powder is open-source and community-driven.
 
@@ -266,7 +266,7 @@ We welcome contributions! Trip2Powder is open-source and community-driven.
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for detailed guidelines.
 
-## 🔐 Private Components
+## Private Components
 
 While Trip2Powder is open-source, certain aspects remain private:
 
@@ -277,7 +277,7 @@ While Trip2Powder is open-source, certain aspects remain private:
 
 These are handled through environment variables and `.env.local` (not committed).
 
-## 📝 Patch Notes
+## Patch Notes
 
 ### v0.1.0 – Beta Launch
 - Added trip planner form with core inputs
@@ -295,9 +295,9 @@ These are handled through environment variables and `.env.local` (not committed)
 Trip2Powder is licensed under the **MIT License**. See [LICENSE](./LICENSE) file for details.
 
 This means you're free to:
-- ✅ Use, copy, and modify the project
-- ✅ Distribute the project
-- ✅ Use it commercially
+- Use, copy, and modify the project
+- Distribute the project
+- Use it commercially
 
 Just include the license and copyright notice.
 
